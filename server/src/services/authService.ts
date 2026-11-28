@@ -1,8 +1,8 @@
-import { createUser, findUserByEmail } from "../db/queries/userQueries";
-import { AuthResponse, User } from "../types/user.types";
+import { createUser, findUserByEmail } from "../db/queries/userQueries.js";
+import { AuthResponse, User } from "../types/user.types.js";
 import bcrypt from 'bcrypt';
-import { generateToken } from "../utils/generateToken";
-import { isValidEmail, isValidPassword } from "../utils/validators";
+import { generateToken } from "../utils/generateToken.js";
+import { isValidEmail, isValidPassword } from "../utils/validators.js";
 
 
 

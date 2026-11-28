@@ -1,8 +1,8 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
-import routes from './routes';
-import { authMiddleware } from './middlewares/authMiddleware';
+import routes from './routes.js';
+import { authMiddleware } from './middlewares/authMiddleware.js';
 
 dotenv.config()
 

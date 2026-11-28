@@ -1,5 +1,5 @@
-import pool from "../pool";
-import { ProfileBody } from "../../types/user.types";
+import pool from "../pool.js";
+import { ProfileBody } from "../../types/user.types.js";
 import camelcaseKeys from "camelcase-keys";
 
 export const createProfile = async (userId: string, profile: ProfileBody) => {

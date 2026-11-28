@@ -1,5 +1,5 @@
 import { Request, Response, Router } from "express";
-import { authService } from "../services/authService";
+import { authService } from "../services/authService.js";
 
 const authController = Router();
 
