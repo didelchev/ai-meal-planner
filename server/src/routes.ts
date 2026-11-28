@@ -1,9 +1,9 @@
 import express, { Router } from 'express';
-import authController from './controllers/authController';
-import tdeeController from './controllers/tdeeController';
-import profileController from './controllers/profileController';
-import { authMiddleware } from './middlewares/authMiddleware';
-import testController from './controllers/testController';
+import authController from './controllers/authController.js';
+import tdeeController from './controllers/tdeeController.js';
+import profileController from './controllers/profileController.js';
+import { authMiddleware } from './middlewares/authMiddleware.js';
+import testController from './controllers/testController.js';
 
 
 const routes = Router();

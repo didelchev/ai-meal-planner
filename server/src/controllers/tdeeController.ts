@@ -1,5 +1,5 @@
 import { Request, Response, Router } from "express";
-import { calculateMacros } from "../services/tdeeService";
+import { calculateMacros } from "../services/tdeeService.js";
 
 
 const tdeeController = Router();

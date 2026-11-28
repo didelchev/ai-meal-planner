@@ -1,6 +1,6 @@
 import { NextFunction, Request, Response } from "express";
 import jwt, { JwtPayload } from "jsonwebtoken";
-import { AuthRequest, TokenPayload } from "../types/user.types";
+import { AuthRequest, TokenPayload } from "../types/user.types.js";
 
 export const authMiddleware = (req: AuthRequest, res: Response, next: NextFunction,
 ) => {

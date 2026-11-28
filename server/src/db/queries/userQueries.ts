@@ -1,5 +1,5 @@
-import pool from "../pool";
-import { User, UserWithPassword } from "../../types/user.types";
+import pool from "../pool.js";
+import { User, UserWithPassword } from "../../types/user.types.js";
 
 export const createUser = async (email: string, username: string, hashedPassword: string):Promise<User> => { 
 
